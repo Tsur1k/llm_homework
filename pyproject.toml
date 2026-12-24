@@ -1,0 +1,26 @@
+[project]
+name = "llm-homework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tsur1k", email = "Tsurik03@mail.ru" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "dotenv>=0.9.9",
+    "ipykernel>=7.4.0",
+    "openai>=3.74.1",
+    "pydantic>=2.14.4",
+    "torch>=2.16.0",
+    "tqdm>=4.70.2",
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+llm-homework = "llm_homework:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
